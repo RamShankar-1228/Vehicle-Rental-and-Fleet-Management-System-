@@ -1,0 +1,2 @@
+// Client-side demonstration gate only; not a security boundary.
+if(sessionStorage.getItem('vrms_admin_demo')!=='1'){alert('Please sign in through the demo admin login.');location.replace('admin-login.html');}
