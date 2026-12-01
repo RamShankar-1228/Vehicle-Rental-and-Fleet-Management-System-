@@ -28,13 +28,25 @@
     }
 
     let destination = new URLSearchParams(window.location.search).get('next') || '';
+
+if (!destination) {
+  try {
+    destination = sessionStorage.getItem('vrms_after_login') || '';
+  } catch (_) {
+    // Session storage is optional.
+  }
+}
     // Only allow known, same-site customer destinations.
     const allowed = new Set(['booking.html', 'pre-booking.html']);
     const cleanDestination = destination.split(/[?#]/)[0];
     if (!allowed.has(cleanDestination) || destination.startsWith('//') || /^[a-z]+:/i.test(destination)) {
       destination = 'vehicles.html';
     }
-
+  try {
+  sessionStorage.removeItem('vrms_after_login');
+} catch (_) {
+  // Session storage is optional.
+}
     window.location.replace(destination);
   });
 })();
