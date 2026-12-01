@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Vehicle Rental and Fleet Management System. Explore vehicles, manage rental bookings and fleet operations." name="description"/>
+<title>
+            Fleet Management | Vehicle Rental and Fleet Management System
+        </title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="images/rental-logo.svg" rel="icon" type="image/svg+xml"/>
+</head>
+<body>
+<a class="skip-link" href="#main">
+            Skip to content
+        </a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<img alt="" class="brand-logo" height="48" src="images/rental-logo.svg" width="48"/>
+<span>
+                        Vehicle Rental
+                        <span class="brand-sub">
+                            &amp;
+                            Fleet Management System
+                        </span>
+</span>
+</a>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="vehicles.html">Vehicles</a>
+<a href="booking.html">Booking</a>
+<a href="pre-booking.html">Pre-booking</a>
+<a href="login.html">Login</a>
+<a href="admin-login.html">Admin Login</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="container section">
+<nav class="admin-nav" aria-label="Admin navigation">
+<a href="admin-dashboard.html">Dashboard</a><a aria-current="page" href="fleet-management.html">Fleet Management</a>
+<a href="admin-dashboard.html#bookings">Bookings</a>
+</nav>
+<div class="page-heading"><p class="eyebrow">ADMIN WORKSPACE</p><h1>Fleet management</h1>
+<p>Add, view, update and delete vehicle records. Data uses the REST API when running, with browser-storage fallback.</p></div>
+<section class="panel">
+<div class="section-heading"><h2 id="vehicle-form-title">Add a vehicle</h2><span id="api-status" class="demo-chip">Checking data service…</span></div>
+<form id="vehicle-form" class="form-grid">
+<input type="hidden" id="vehicle-id">
+<div class="field"><label for="vehicle-name">Vehicle name</label><input id="vehicle-name" required maxlength="70" placeholder="e.g. Tata Nexon"></div>
+<div class="field"><label for="vehicle-category">Category</label><select id="vehicle-category" required><option value="Car">Car</option><option value="SUV">SUV</option><option value="Bike">Bike</option></select></div>
+<div class="field"><label for="vehicle-rate">Daily rate (₹)</label><input id="vehicle-rate" type="number" min="1" required></div>
+<div class="field"><label for="vehicle-status">Status</label><select id="vehicle-status"><option>Available</option><option>Booked</option><option>Maintenance</option></select></div>
+<div class="field"><label for="vehicle-image">Image path</label><input id="vehicle-image" placeholder="images/swift.jpg"></div>
+<div class="field"><label for="vehicle-description">Description</label><input id="vehicle-description" maxlength="160"></div>
+<div class="field form-actions"><button class="button" type="submit" id="save-vehicle">Save vehicle</button> <button class="button secondary" type="button" id="cancel-edit">Clear</button></div>
+</form><p id="vehicle-feedback" role="status" aria-live="polite"></p>
+</section>
+<section class="section"><div class="section-heading"><h2>Vehicle records</h2><input id="vehicle-search" placeholder="Search vehicles…" aria-label="Search vehicles"></div>
+<div class="table-wrap"><table><thead><tr><th>Vehicle</th><th>Category</th><th>Daily rate</th><th>Status</th><th>Actions</th></tr></thead><tbody id="vehicle-rows"><tr><td colspan="5">Loading vehicles…</td></tr></tbody></table></div></section>
+</div></main>
+<footer>
+<div class="container footer-grid">
+<div>
+<strong>
+                        Vehicle Rental and Fleet Management System
+                    </strong>
+<p>
+                        GLA University, Mathura · B.Tech CSE mini project
+                    </p>
+</div>
+<nav aria-label="Footer navigation">
+<a href="index.html">
+                        Home
+                    </a>
+<a href="vehicles.html">
+                        Vehicles
+                    </a>
+<a href="booking.html">
+                        Booking
+                    </a>
+<a href="admin-dashboard.html">
+                        Admin Dashboard
+                    </a>
+</nav>
+</div>
+<div class="container footer-note">
+                Vehicle Rental & Fleet Management · Customer Services
+            </div>
+</footer>
+<script defer src="js/common.js"></script>\n<script defer src="js/api.js"></script>\n<script defer src="js/admin-guard.js"></script>\n<script defer src="js/fleet-crud.js"></script>
+
+</body>
+</html>
