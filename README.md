@@ -411,3 +411,11 @@ The project can be extended with:
 
 This project is developed for **educational and academic purposes** as part of a college mini project.
  origin/dev
+
+---
+
+## Pratham Vishnani
+
+Assigned pages:
+- vehicles.html
+- vehicle-details.html
