@@ -129,8 +129,10 @@ legend { font-size: 1rem; font-weight: 700; padding: 0 0 20px; }
 .rental-guide dt { font-weight: 700; }
 dd { margin: 4px 0 0; }
 .rental-guide dd { font-size: .87rem; color: var(--muted); }
-/* 7. Details: native fragment links select a static HTML panel */
+/* 7. Details and page navigation */
 .vehicle-panel { display: none; }
+.vehicle-panel[hidden] { display: none !important; }
+.vehicle-panel.is-active { display: block !important; }
 .default-panel { display: block; }
 .vehicle-panel:target { display: block; }
 .vehicle-panel:target ~ .default-panel { display: none; }
@@ -250,3 +252,42 @@ input:disabled { color: #667469; background: #edf1eb; }
 .detail-image img { width: 100%; max-height: 520px; object-fit: contain; background: #eef1ec; }
 .auth-intro img, .rental-guide img { max-height: 340px; object-fit: contain; background: #eef1ec; }
 @media (max-width: 520px) { .vehicle-card img, .hero-visual img { height: 230px; } }
+
+
+/* 12. Vehicle card hover animation */
+.vehicle-card {
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+    will-change: transform;
+}
+.vehicle-card img {
+    transition: transform 300ms ease;
+}
+.vehicle-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 28px rgba(16, 58, 44, 0.18);
+    animation: vehicle-card-glow 1.4s ease-in-out infinite alternate;
+}
+.vehicle-card:hover img {
+    transform: scale(1.035);
+}
+@keyframes vehicle-card-glow {
+    from { box-shadow: 0 8px 22px rgba(16, 58, 44, 0.12); }
+    to { box-shadow: 0 12px 30px rgba(16, 58, 44, 0.24); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .vehicle-card, .vehicle-card img { transition: none; }
+    .vehicle-card:hover { animation: none; transform: none; }
+    .vehicle-card:hover img { transform: none; }
+}
+
+/* Interactive CRUD workspace */
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:end}
+.form-grid .field{display:flex;flex-direction:column;gap:7px}
+.form-grid input,.form-grid select,#vehicle-search,td select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.button.danger{background:#a83232;color:#fff;border:0}
+#vehicle-feedback,#dashboard-feedback{min-height:24px;margin-top:12px;font-weight:600}
+#vehicle-rows button,#booking-rows button{padding:7px 11px;margin:2px}
+#vehicle-rows small{color:#64748b}
+@media(max-width:650px){.form-grid{grid-template-columns:1fr}.table-wrap{overflow-x:auto}}
