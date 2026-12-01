@@ -1,30 +1,31 @@
 <!DOCTYPE html>
+
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Vehicle Rental and Fleet Management System. An HTML and CSS college mini project.">
-        <title>Payment Demo | Vehicle Rental and Fleet Management System</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="icon" href="images/rental-logo.svg" type="image/svg+xml">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Vehicle Rental and Fleet Management System. Explore vehicles, manage rental bookings and fleet operations." name="description"/>
+<title>Payment Demo | Vehicle Rental and Fleet Management System</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="images/rental-logo.svg" rel="icon" type="image/svg+xml"/>
+</head>
+<body>
+<a class="skip-link" href="#main">
             Skip to content
         </a>
-        <header class="site-header">
-            <div class="container header-inner">
-                <a class="brand" href="index.html">
-                    <img class="brand-logo" src="images/rental-logo.svg" alt="" width="48" height="48">
-                    <span>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<img alt="" class="brand-logo" height="48" src="images/rental-logo.svg" width="48"/>
+<span>
                         Vehicle Rental
                         <span class="brand-sub">
                             &amp;
                             Fleet Management System
                         </span>
-                    </span>
-                </a>
-                <nav aria-label="Main navigation">
+</span>
+</a>
+<nav aria-label="Main navigation">
 <a href="index.html">Home</a>
 <a href="vehicles.html">Vehicles</a>
 <a href="booking.html">Booking</a>
@@ -32,9 +33,9 @@
 <a href="login.html">Login</a>
 <a href="admin-login.html">Admin Login</a>
 </nav>
-            </div>
-        </header>
-        <main id="main">
+</div>
+</header>
+<main id="main">
 <div class="container section">
 <div class="page-heading">
 <p class="eyebrow">PAYMENT PREVIEW</p>
@@ -44,11 +45,11 @@
 <div class="booking-layout">
 <section class="panel">
 <h2>Choose a payment method</h2>
-<p>This is a static demonstration. Do not enter card details, bank credentials or a UPI PIN.</p>
+<p>Online payment processing is not currently enabled. Do not enter card details, bank credentials or a UPI PIN.</p>
 <form action="payment.html#demo-result" method="get">
 <div class="field">
 <label for="payment-method">Payment Method *</label>
-<select id="payment-method" required>
+<select id="payment-method" required="True">
 <option value="">Select an option</option>
 <option>UPI (demo)</option>
 <option>Debit / Credit Card (demo)</option>
@@ -66,11 +67,11 @@
 <div class="form-grid">
 <div class="field">
 <label for="sample-card">Example card</label>
-<input id="sample-card" type="text" disabled value="•••• •••• •••• 1234">
+<input disabled="" id="sample-card" type="text" value="•••• •••• •••• 1234"/>
 </div>
 <div class="field">
 <label for="sample-expiry">Example expiry</label>
-<input id="sample-expiry" type="text" disabled value="MM / YY">
+<input disabled="" id="sample-expiry" type="text" value="MM / YY"/>
 </div>
 </div>
 </details>
@@ -87,7 +88,7 @@
 <aside class="panel rental-guide">
 <p class="eyebrow">FIXED EXAMPLE · NOT YOUR BOOKING</p>
 <h2>Rental summary</h2>
-<img src="images/swift.jpg" alt="Suzuki Swift concept display photograph" width="660" height="400">
+<img alt="Suzuki Swift concept display photograph" height="400" src="images/swift.jpg" width="660"/>
 <dl>
 <div>
 <dt>Vehicle</dt>
@@ -115,32 +116,34 @@
 </div>
 </div>
 </main>
-        <footer>
-            <div class="container footer-grid">
-                <div>
-                    <strong>
+<footer>
+<div class="container footer-grid">
+<div>
+<strong>
                         Vehicle Rental and Fleet Management System
                     </strong>
-                    <p>
+<p>
                         GLA University, Mathura · B.Tech CSE mini project
                     </p>
-                </div>
-                <nav aria-label="Footer navigation">
-                    <a href="index.html">
+</div>
+<nav aria-label="Footer navigation">
+<a href="index.html">
                         Home
                     </a>
-                    <a href="vehicles.html">
+<a href="vehicles.html">
                         Vehicles
                     </a>
-                    <a href="booking.html">
+<a href="booking.html">
                         Booking
                     </a>
-                    <a href="admin-login.html">Admin Login</a>
-                </nav>
+<a href="admin-login.html">Admin Login</a>
+</nav>
+</div>
+<div class="container footer-note">
+                Vehicle Rental & Fleet Management · Payment Information
             </div>
-            <div class="container footer-note">
-                Academic demonstration · Sample rates and availability · No real reservations
-            </div>
-        </footer>
-    </body>
+</footer>
+<script defer src="js/common.js"></script>
+<script defer src="js/payment.js"></script>
+</body>
 </html>
