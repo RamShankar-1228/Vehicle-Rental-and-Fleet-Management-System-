@@ -1,5 +1,6 @@
-# Vehicle Rental and Fleet Management System (SB Group-12 Mini Project)
+# Vehicle Rental System - Priya-Sharma
 
+This ZIP contains only the HTML pages assigned to Priya-Sharma, plus shared CSS, images and JavaScript dependencies needed by those pages.
 A clean, responsive **Vehicle Rental and Fleet Management System** developed as a college mini project. The project provides a complete front-end interface for customers to explore rental vehicles, view vehicle details, register/login, submit booking and pre-booking requests, preview payment options, while also providing an admin interface for fleet and booking management.
 
 The project is designed using **HTML5 and CSS3** with a focus on responsive layouts, user-friendly navigation, vehicle presentation, rental forms, and separate customer and administrator interfaces.
@@ -23,9 +24,16 @@ The Vehicle Rental and Fleet Management System provides a structured web interfa
 
 > **Note:** This is a front-end academic project. The login, booking, payment and administration modules are currently implemented as static/demo interfaces and do not use a backend database or real payment gateway.
 
----
+Assigned pages:
+- admin-login.html
+- admin-dashboard.html
+- fleet-management.html
 
-## 👥 Project Contributors & Module Distribution
+
+ HEAD
+Note: this is an ownership split, not a fully standalone site; navigation to pages owned by other teammates requires the combined project. Shared assets are included as support and are not additional page ownership.
+
+Run instructions: open the pages with Live Server. For API/backend functionality, use the original project's setup instructions where applicable.
 
 | Member                       | Assigned Pages / Modules                                                                                           | Branch                           |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------------------------- |
@@ -402,3 +410,4 @@ The project can be extended with:
 ## 📜 License
 
 This project is developed for **educational and academic purposes** as part of a college mini project.
+ origin/dev
